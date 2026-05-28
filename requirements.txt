@@ -1,0 +1,13 @@
+# CabbageTrack — Python dependencies
+# Developed on Google Colab (Python 3.10, CUDA 12.x)
+# Install with: pip install -r requirements.txt
+
+ultralytics>=8.0.0        # YOLOv9c-seg detection + BoT-SORT tracking
+kornia>=0.7.0             # Phase correlation visual odometry
+scipy>=1.11.0             # Hungarian algorithm, circular statistics
+opencv-python>=4.8.0      # Video I/O and image processing
+torch>=2.0.0              # GPU inference (CUDA recommended)
+torchvision>=0.15.0       # Torch vision utilities
+numpy>=1.24.0             # Array operations
+matplotlib>=3.7.0         # Field map visualisation
+scikit-learn>=1.3.0       # Evaluation metrics
